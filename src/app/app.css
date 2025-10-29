@@ -19,20 +19,6 @@ main{
   border: 3px solid black;
 }
 
-/*.hour{
-  --s: 10px; !* image size *!
-  --g: calc(var(--d)*3/7);  !* control the gap *!
-
-  width: var(--s);
-  height: var(--s);
-  grid-area: 1/1;
-  offset:
-    circle(calc(var(--s)/(2*sin(.5turn/sibling-count())) + var(--g)))
-    calc(100%*sibling-index()/sibling-count()) 0deg;
-
-  font-size: large;
-}*/
-
 .hour{
   position: absolute;
   top: 50%;

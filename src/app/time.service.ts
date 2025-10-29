@@ -11,7 +11,7 @@ export class TimeService {
   getCurrentTime(){
     return this.httpClient.get('https://timeapi.io/api/time/current/zone?timeZone=Europe%2FAmsterdam')
       .pipe(
-        timeout(3000),
+        timeout(5000),
         map((response: any) => {
           return {
             hour: response.hour,
