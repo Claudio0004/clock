@@ -19,9 +19,9 @@ main{
   border: 3px solid black;
 }
 
-.hour{
-  --s: 10px; /* image size */
-  --g: calc(var(--d)*3/7);  /* control the gap */
+/*.hour{
+  --s: 10px; !* image size *!
+  --g: calc(var(--d)*3/7);  !* control the gap *!
 
   width: var(--s);
   height: var(--s);
@@ -31,10 +31,22 @@ main{
     calc(100%*sibling-index()/sibling-count()) 0deg;
 
   font-size: large;
+}*/
+
+.hour{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform:
+    rotate(calc(var(--i) * 30deg))
+    translate(calc(var(--d)*3/7))
+    rotate(calc(var(--i) * -30deg));
+  transform-origin: center;
+  font-size: large;
 }
 
 .hand{
-  --hw: 20vw;
+  --hw: 18vw;
 
   position: absolute;
   bottom: calc(var(--d)/2);
@@ -50,6 +62,7 @@ main{
 
 .minutes{
   width: calc(var(--hw)*3/4);
+  border: 2px solid black;
 }
 
 .seconds{

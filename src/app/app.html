@@ -1,18 +1,9 @@
 <main>
   <div class="clock">
     <div class="circle">
-      <div class="hour">4</div>
-      <div class="hour">5</div>
-      <div class="hour">6</div>
-      <div class="hour">7</div>
-      <div class="hour">8</div>
-      <div class="hour">9</div>
-      <div class="hour">10</div>
-      <div class="hour">11</div>
-      <div class="hour">12</div>
-      <div class="hour">1</div>
-      <div class="hour">2</div>
-      <div class="hour">3</div>
+      @for(h of hours; let i = $index; track i){
+        <div class="hour" [style.--i]="i">{{h}}</div>
+      }
     </div>
     @if(timeLoaded){
       <div class="hours hand" [ngStyle]='{transform: `rotate(${hour()*30 - 90}deg)`}'></div>
