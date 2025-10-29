@@ -46,7 +46,9 @@ export class App implements OnInit {
 
     this.destroyRef.onDestroy(() => {
       subscription.unsubscribe()
-      clearInterval(interval);
+      if(interval){
+        clearInterval(interval);
+      }
     });
   }
 
