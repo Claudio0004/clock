@@ -20,7 +20,7 @@ export class TimeService {
             milliSeconds: response.milliSeconds,
           };
         }),
-        catchError(err => {
+        catchError(() => {
           // fallback: use local system time if API call fails
           const localDate = new Date();
 
