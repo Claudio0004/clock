@@ -2,7 +2,7 @@
   <div class="clock">
     <div class="circle">
       @for(h of hours; let i = $index; track i){
-        <div class="hour" [style.--i]="i">{{h}}</div>
+        <div class="hour" [style.--i]="i - 2">{{h}}</div>
       }
     </div>
     @if(timeLoaded){

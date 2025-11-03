@@ -16,7 +16,7 @@ export class App implements OnInit {
   timeLoaded = false;
   error = false;
 
-  hours = Array.from({ length: 12 }, (_, i) => ((i + 3 - 1) % 12) + 1);
+  hours = Array.from({ length: 12 }, (_, i) => (i % 12) + 1);
 
   hour = signal(0);
   minute = signal(0);
